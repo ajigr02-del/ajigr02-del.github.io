@@ -1,0 +1,1 @@
+# ajigr02-del.github.io
